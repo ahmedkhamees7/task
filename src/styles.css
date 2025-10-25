@@ -1,0 +1,30 @@
+:root{
+  --accent:#0b5ed7;
+  --muted:#6c757d;
+}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f4f6f8; margin:0}
+.app{min-height:100vh}
+.nav{display:flex;gap:12px;padding:16px;background:white;border-bottom:1px solid #e6e9ee}
+.nav a{color:var(--accent);text-decoration:none;font-weight:600}
+.main{padding:24px}
+.card{background:white;padding:18px;border-radius:8px;box-shadow:0 1px 6px rgba(16,24,40,0.06)}
+.row{display:flex;gap:8px;margin-top:10px}
+label{display:block;margin:8px 0}
+input, select{padding:8px;border:1px solid #d1d5db;border-radius:6px;width:100%}
+button{background:var(--accent);color:white;padding:8px 12px;border-radius:6px;border:none;cursor:pointer}
+button.reject{background:#dc3545}
+button.approve{background:#198754}
+.msg{padding:10px;border-radius:6px;margin-bottom:10px}
+.msg.success{background:#d1e7dd;color:#0f5132}
+.msg.error{background:#f8d7da;color:#842029}
+.preview{margin-top:6px;color:var(--muted)}
+.stats{display:flex;gap:16px;margin-bottom:12px}
+.controls{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.entries{width:100%;border-collapse:collapse}
+.entries th{background:#0b5ed7;color:white;padding:8px}
+.entries td, .entries th{border:1px solid #e9ecef;padding:8px;text-align:center}
+.pending{color:orange}
+.approved{color:green}
+.rejected{color:red}
+.pending-list{display:flex;flex-direction:column;gap:8px}
+.pending-card{padding:12px;border:1px solid #e9ecef;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
